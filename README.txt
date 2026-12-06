@@ -1,0 +1,1 @@
+Upload all files to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main / (root). Open the published HTTPS page on iPhone and tap each subscription. Calendar colors and alerts depend on Apple Calendar settings. Dates: 2026-12-08 through 2027-12-07. Replace ICS files at the same URLs for annual updates.
